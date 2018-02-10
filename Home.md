@@ -32,8 +32,12 @@
 
 - In the above visualization, we can see that there are 150370 cases. These cases are the total number of fines which are processed.  
 
-- There are total 561470 events, where 2 is the minimum and 20 is the maximum events per case are processed. Events could be the total charges such as drink and drive are two events per case. 
+- There are total 561470 events, where 2 is the minimum and 20 is the maximum events processed per case. 
 
 - We have 11 event classes in our dataset and there is only 1 type of event. 
 
 - There are between 2 and 10 different event classes per case.
+
+We can also go to the summary option on the left-hand side of the visualisation panel and check the summary of the dataset. 
+
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/summary.png)
