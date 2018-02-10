@@ -6,7 +6,7 @@
 
 - The data consist of an event log, recording the processing of road traffic fines. 
 
-- There is no other information given about the data. The task of this analysis is to deduct all the related information from the data in the event log.
+- The task of this analysis is to deduct all the related information from the data in the event log.
 
 # Data Acquisition
 
@@ -41,3 +41,16 @@
 We can also go to the summary option on the left-hand side of the visualisation panel and check the summary of the dataset. 
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/summary.png)
+
+In the above image, we can see that detailed summary of the dataset such as how many fines are created, how many payments are done, how many penalties are added and how many have appealed to judge etc. 
+
+# Data Analysis using Visualisation
+
+let's do some data analysis using some visualization in Prom Lite. let's see what we will find from visualizing the dataset.
+
+
+
+
+
+
+
