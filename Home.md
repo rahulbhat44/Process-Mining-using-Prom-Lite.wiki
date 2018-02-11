@@ -56,6 +56,24 @@ Let's go step by step in the list of visualization in Prom Lite and see what we 
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_3.png)
 
+The above visualization shows the first 9 traces and below we can see the description. The description shows the total number of traces, events, classes, attributes, variants and events per trace.  
 
+From the visualization we can see that:
 
+- The data has been collected between 2000 and 2013, it means we have data of fourteen years.
 
+- The first five traces covered about 90% of cases and none of them went to court. 
+
+- We can also see that in the first nine traces about 44% of cases end with payment. 
+
+- In the first nine traces, 53.79% cases end in non-payment. 
+
+- 38,57% went for credit collection. 
+
+- The question which comes in mind is what about the cases which are ended in non-payment, are these cases lost or still in progress. 
+
+- We can see that from the visualization that the payments can also be done in instalments. 
+
+- Penalties are also added for late payment and the important thing is after adding penalty 15% payments are quickly done.  
+
+### 
