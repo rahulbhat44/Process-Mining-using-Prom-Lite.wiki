@@ -119,7 +119,7 @@ The order is:
 
 - We can also see that the event "send for credit collection" only contain few dots, it means "send for credit collection" is happening very rarely. From this, we can also conclude that the payment is occurring frequently because if the payment is not done then only the event send for credit collection occurs.  
 
-### Dotted Chart with Color Attribute: Event name: Fig 5
+### Dotted Chart with Colour Attribute: Event name: Fig 5
 
 We can also see the visualization without multicolour. A single colour for each event. This will happen if we colour by event name shown below. 
 
@@ -127,6 +127,7 @@ We can also see the visualization without multicolour. A single colour for each 
 
 In the above figure, we can see which colour represents which event. 
 
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_6.png)
 
 
 
