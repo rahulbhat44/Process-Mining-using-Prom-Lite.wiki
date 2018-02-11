@@ -58,7 +58,7 @@ Let's go step by step in the list of visualization in Prom Lite and see what we 
 
 The above visualization shows the first 9 traces and below we can see the description. The description shows the total number of traces, events, classes, attributes, variants and events per trace.  
 
-From the visualization we can see that:
+# From the visualization we can see that:
 
 - The data has been collected between 2000 and 2013, it means we have data of fourteen years.
 
@@ -77,3 +77,5 @@ From the visualization we can see that:
 - Penalties are also added for late payment and the important thing is after adding penalty 15% payments are quickly done.  
 
 ### 
+
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_4.png)
