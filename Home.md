@@ -54,8 +54,7 @@ Let's go step by step in the list of visualization in Prom Lite and see what we 
 
 ### Explore Event Log (trace variant) Visualization
 
-![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Figure_3.png)
-
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_3.png)
 
 
 
