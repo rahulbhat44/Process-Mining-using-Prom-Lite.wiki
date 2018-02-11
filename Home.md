@@ -133,11 +133,31 @@ In the visualization below we changed the Y-axis to index by time and the rest i
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_6.png)
 
+- The index position 0 shows the event 1 (create fine). 
+
+- The index position 1 shows that after creating a fine the event payment (5) is done or after the event send fine (3) the event payment (5) soon happens. 
+
+- this shows that some fines are paid early i.e 1 -> 5 and 1 -> 2 -> 5. 
+
+- The index position 2 shows that after the event insert fine notification (3) the payment is done and so on. 
+We can see that events are occurring in the same order we shown above (1 -> 2 -> 3 -> 4 -> 5).
+
+- We can also figure out that there are two types of cases:
+
+(a) Cases without appeal i.e events 1,2,3,4 and 5. 
+(b) Cases with the appeal because where there is appeal the events are occurring in this way i.e 6,7,8,9 and 10. 
+
+- We have already discussed above in the fig. 1 that the maximum number of events per case is 20 and the above figure shows that the maximum index goes until 12 only where two cases happened but no cases occur after the index 12. 
+
+- We can also notice that which is quite strange is that there are no cases at index 10 and 11 but two cases at index 12.
+
+- From this we can assume that this visualization doesn't show the whole dataset, it is possible that this visualization shows only the sample dataset. 
+
+
+
+ 
 
 
 
 
 
-
-
-- 
