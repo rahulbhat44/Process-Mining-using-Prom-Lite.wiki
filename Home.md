@@ -80,6 +80,10 @@ The above visualization shows the first 9 traces and below we can see the descri
 
 Next visualization is a dotted chart in which the X-axis is Timestamp and Y-axis is event name and the colour represents the index. Below you can see that visualization. 
 
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_5.png)
+
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_4.png)
 
-The first thing we can notice is the 
+- The first thing we can notice is that the data is from 2000 to 2013.
+
+- 
