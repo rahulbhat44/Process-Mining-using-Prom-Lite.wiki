@@ -76,6 +76,10 @@ The above visualization shows the first 9 traces and below we can see the descri
 
 - Penalties are also added for late payment and the important thing is after adding penalty 15% payments are quickly done.  
 
-### 
+### Dotted Chart
+
+Next visualization is a dotted chart in which the X-axis is Timestamp and Y-axis is event name and the colour represents the index. Below you can see that visualization. 
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_4.png)
+
+The first thing we can notice is the 
