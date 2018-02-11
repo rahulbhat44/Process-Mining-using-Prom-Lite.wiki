@@ -40,6 +40,8 @@
 
 We can also go to the summary option on the left-hand side of the visualisation panel and check the summary of the dataset. 
 
+### Summary of Event Log
+
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/summary.png)
 
 In the above image, we can see that detailed summary of the dataset such as how many fines are created, how many payments are done, how many penalties are added and how many have appealed to judge etc. 
@@ -48,7 +50,11 @@ In the above image, we can see that detailed summary of the dataset such as how 
 
 let's do some data analysis using some visualization in Prom Lite. let's see what we will find from visualizing the dataset.
 
+Let's go step by step in the list of visualization in Prom Lite and see what we will find. So, the first in the list is "explore event log (trace variant) visualization". Below you can see the visualization. 
 
+### Explore Event Log (trace variant) Visualization
+
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Figure_3.png)
 
 
 
