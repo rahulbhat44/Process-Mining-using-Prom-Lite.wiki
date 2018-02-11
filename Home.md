@@ -125,7 +125,11 @@ We can also see the visualization without multicolour. A single colour for each 
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_4.png)
 
-In the above figure, we can see which colour represents which event. 
+In the above figure, we can see which colour represents which event.
+
+###  Dotted Chart with Colour Attribute: Event name: Fig 6
+
+In the visualization below we changed the Y-axis to index by time and the rest is same as above dotted chart. 
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_6.png)
 
