@@ -58,7 +58,7 @@ Let's go step by step in the list of visualization in Prom Lite and see what we 
 
 The above visualization shows the first 9 traces and below we can see the description. The description shows the total number of traces, events, classes, attributes, variants and events per trace.  
 
-# From the visualization we can see that:
+### From the visualization we can see that:
 
 - The data has been collected between 2000 and 2013, it means we have data of fourteen years.
 
@@ -76,39 +76,62 @@ The above visualization shows the first 9 traces and below we can see the descri
 
 - Penalties are also added for late payment and the important thing is after adding penalty 15% payments are quickly done.  
 
-### Dotted Chart - Color Attribute: Index in Trace: Fig 4
+### Dotted Chart with Color Attribute: Index in Trace: Fig 4
 
 Next visualization is a dotted chart in which the X-axis is a timestamp and Y-axis is event name and the colour represents the index. Below you can see that visualization. 
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_5.png)
 
-- The first thing we can notice is that the data is from 2000 to 2013.
+- The first thing we can notice from the visualization is that the data is from 2000 to 2013.
 
-- 11 event types are shown in the above visualization. These events typically are in a particular order, provisionally reordered and grouped these are:
-a: create fine
-b: send fine
-c: insert fine notification
-d: add penalty (optional, occurs for late payment?)
-e: payment
-= = = = =
-f: send appeal to prefecture
-g: insert date appeal to prefecture
-h: receive results appeal to prefecture
-i: notify results appeal to offender
-j: appeal to judge
-= = = =
-k: send for credit collection
-the events a, b and c almost always occur (their dotted lines are solid)
-the lines a, b, c lines have constant colour. The colour represents the index of the event in the trace (is it the first, second, third, etc. event in the trace). So the a, b and c are processed in a fixed sequence (probably a->b->c)
-The line for event e -payment- is solid, so most fines are paid in the end. The line for k "send for credit collection" only contain a few dots, this supports the idea of frequent payment.
-The e line is multicoloured, so payment has not a fixed index (can occur as the fourth, the fifth, the sixth etc. step in the process).
-probably e is the last step in most traces.
-the d line for "add penalty" is solid also; that would mean that this occurs frequently.
-Figure 2a was coloured by index position.
-If we colour by event name we get figure 2b.
-Here we can see which colour will represents which event in figure 2c.
+- There are 11 event types and If we see the visualizations carefully, we can see that these events typically are in a particular order, we can also notice this ordered events from the last visualization i.e Fig 3.
+
+The order is:
+
+### 1st Order
+
+1: create fine
+2: send fine
+3: insert fine notification
+4: add penalty 
+5: payment
+
+### 2nd Order
+
+6: send appeal to prefecture
+7: insert date appeal to prefecture
+8: receive results appeal to prefecture
+9: notify results appeal to offender
+10: appeal to judge
+
+### 3rd Order
+11: send for credit collection
+
+- The events are happening in the ordered show above. 
+
+- We can see that there is a solid line for the events 1, 2 and 3. From this solid line, we can say that these events occur almost everytime. 
+
+- For the events 1, 2 and 3, we can also see that there is no mix up i.e no other lines are mixed with their lines  (multicoloured) because they have constant colour. As we have mentioned above that the colour represents the index of the event in the trace i.e the first, second, third, etc. event in the trace. So, it means that these three events are processed in a fixed sequence. 
+
+- The fourth event whose colour is solid after the events 1, 2 and 3 are "add penalty" which is event number 4. We can say that the event 4 "add penalty also" occurs more frequently because of the solid line. 
+
+- We have also discussed and seen above in fig 3 that the payment is done (event 5) soon after adding the penalty. So we can say that the most fines are paid in the end and these five events are in order. Probably payment is the last step in most traces.
+
+- We can also see that the event "send for credit collection" only contain few dots, it means "send for credit collection" is happening very rarely. From this, we can also conclude that the payment is occurring frequently because if the payment is not done then only the event send for credit collection occurs.  
+
+### Dotted Chart with Color Attribute: Event name: Fig 5
+
+We can also see the visualization without multicolour. A single colour for each event. This will happen if we colour by event name shown below. 
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_4.png)
+
+In the above figure, we can see which colour represents which event. 
+
+
+
+
+
+
 
 
 
