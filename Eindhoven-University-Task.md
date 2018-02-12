@@ -177,6 +177,8 @@ We have created a fuzzy model by using a plug-in "mine for fuzzy model" and we g
 
 - We discussed above that an event "send appeal to prefecture" cannot be the end stage, the end event should be payment or send for credit collection after. But in this model we found that there is a payment loop and a transition to an event "send for credit collection".
 
+### Petri-net process model on filtered data
+
 
 
 
