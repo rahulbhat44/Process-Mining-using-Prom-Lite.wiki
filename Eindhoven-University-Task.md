@@ -74,7 +74,12 @@ The above visualization shows the first 9 traces and below we can see the descri
 
 - We can see that from the visualization that the payments can also be done in instalments. 
 
-- Penalties are also added for late payment and the important thing is after adding penalty 15% payments are quickly done.  
+- Penalties are also added for late payment and the important thing is after adding penalty 15% payments are quickly done.
+
+- The most of the cases ended with "payment" and "send to credit collection". 
+
+- We can see that in the second last row i.e 8th row that the event ended with "send appeal to prefecture" and we know that this can not be the end event of a trace, there should be an event "payment" or "send to credit collection" so from this we can conclude that 2,497 cases are still pending. 
+
 
 ### Dotted Chart with Color Attribute: Index in Trace: Fig 4
 
@@ -117,7 +122,7 @@ The order is:
 
 - We have also discussed and seen above in fig 3 that the payment is done (event 5) soon after adding the penalty. So we can say that the most fines are paid in the end and these five events are in order. Probably payment is the last step in most traces.
 
-- We can also see that the event "send for credit collection" only contain few dots, it means "send for credit collection" is happening very rarely. From this, we can also conclude that the payment is occurring frequently because if the payment is not done then only the event send for credit collection occurs.  
+- We can also see that the event "send for credit collection" only contains few dots, it means "send for credit collection" is happening very rarely. From this, we can also conclude that the payment is occurring frequently because if the payment is not done then only the event send for credit collection occurs.  
 
 ### Dotted Chart with Colour Attribute: Event name: Fig 5
 
@@ -153,9 +158,32 @@ We can see that events are occurring in the same order we shown above (1 -> 2 ->
 
 - From this we can assume that this visualization doesn't show the whole dataset, it is possible that this visualization shows only the sample dataset. 
 
+###  Dotted chart represents trace processing in time: colour attribute - event name) Fig 7
+
+- We can see in the above figure that the traces start with the event "create fine" shows in light green colour and after that there is an event "payment" shown in yellow colour and then event "insert fine" shows in dark blue colour and so on. 
+
+- We can see from the figure that after 2012 the activities are happening but very less, so we can say that most of the cases got closed after 2012. 
+
+### Fuzzy process model on filtered data - Fig 8
+
+We have created a fuzzy model by using a plug-in "mine for fuzzy model" and we got the figure shown below. Let's see what this model is showing.
 
 
- 
+- We can see that the events are ordered (create fine -> send fine -> Insert fine notification -> Add penalty)as we discussed above but this order should end with an event "Payement" in the end. But his model doesn't show a direct link to Payment.  
+
+- There is one more unusual thing happening in the model and that is there is a direct link between create fine and appeal to judge, which is not possible. Appeal to judge can only occur after the event "send appeal to prefecture". 
+
+- An event "Notify results Appeal to offender" is also missing which should be the event before "Appeal to Judge". 
+
+- We discussed above that an event "send appeal to prefecture" cannot be the end stage, the end event should be payment or send for credit collection after. But in this model we found that there is a payment loop and a transition to an event "send for credit collection".
+
+
+
+
+
+
+
+
 
 
 
