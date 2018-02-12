@@ -158,32 +158,32 @@ We can see that events are occurring in the same order we shown above (1 -> 2 ->
 
 - From this we can assume that this visualization doesn't show the whole dataset, it is possible that this visualization shows only the sample dataset. 
 
-###  Dotted chart represents trace processing in time: colour attribute - event name) Fig 7
+###  Dotted chart represents trace processing in time: colour attribute - event name Fig 7
 
 - We can see in the above figure that the traces start with the event "create fine" shows in light green colour and after that, there is an event "payment" shown in yellow colour and then event "insert fine" shows in dark blue colour and so on. 
 
 - We can see from the figure that after 2012 the activities are happening but very less, so we can say that most of the cases got closed after 2012. 
 
-### Fuzzy process model - Fig 7
+### Fuzzy process model - Fig 8
 
 We have created a fuzzy model by using a plug-in "mine for fuzzy model" and we got the figure shown below. Let's see what this model is showing.
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_7.png)
 
-
-- We can see that the events are ordered (create fine -> send fine -> Insert fine notification -> Add penalty)as we discussed above but this order should end with an event "Payement" in the end. But his model doesn't show a direct link to Payment.  
+- We can see that the events are ordered as (create fine -> send fine -> Insert fine notification -> Add penalty) but according to our analysis from the above figures, this order should end with an event "Payment". But this model doesn't show a direct link to Payment.  
 
 - There is one more unusual thing happening in the model and that is there is a direct link between create fine and appeal to judge, which is not possible. Appeal to judge can only occur after the event "send appeal to prefecture". 
 
 - An event "Notify results Appeal to offender" is also missing which should be the event before "Appeal to Judge". 
 
-- We discussed above that an event "send appeal to prefecture" cannot be the end stage, the end event should be payment or send for credit collection after. But in this model we found that there is a payment loop and a transition to an event "send for credit collection".
+- We discussed above that an event "send appeal to prefecture" cannot be the end stage, the end event should be payment or send for credit collection. But in this model, we found that there is a payment loop and a transition to an event "send for credit collection".
 
-### Petri-net process model on filtered data
+### mine Petri net with inductive miner - Fig 9
 
+We created a "mine Petri net with inductive miner" visualization which produced a more detailed preliminary model.
+The figure is shown below. 
 
-
-
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_8.png)
 
 
 
