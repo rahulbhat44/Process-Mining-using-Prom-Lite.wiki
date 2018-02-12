@@ -134,7 +134,7 @@ In the above figure, we can see which colour represents which event.
 
 ###  Dotted Chart with Colour Attribute: Event name: Fig 6
 
-In the visualization below we changed the Y-axis to index by time and the rest is same as above dotted chart. 
+In the visualization below we changed the Y-axis to index by time and the rest is same as the above dotted chart. 
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_6.png)
 
@@ -160,13 +160,15 @@ We can see that events are occurring in the same order we shown above (1 -> 2 ->
 
 ###  Dotted chart represents trace processing in time: colour attribute - event name) Fig 7
 
-- We can see in the above figure that the traces start with the event "create fine" shows in light green colour and after that there is an event "payment" shown in yellow colour and then event "insert fine" shows in dark blue colour and so on. 
+- We can see in the above figure that the traces start with the event "create fine" shows in light green colour and after that, there is an event "payment" shown in yellow colour and then event "insert fine" shows in dark blue colour and so on. 
 
 - We can see from the figure that after 2012 the activities are happening but very less, so we can say that most of the cases got closed after 2012. 
 
-### Fuzzy process model on filtered data - Fig 8
+### Fuzzy process model - Fig 7
 
 We have created a fuzzy model by using a plug-in "mine for fuzzy model" and we got the figure shown below. Let's see what this model is showing.
+
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_7.png)
 
 
 - We can see that the events are ordered (create fine -> send fine -> Insert fine notification -> Add penalty)as we discussed above but this order should end with an event "Payement" in the end. But his model doesn't show a direct link to Payment.  
@@ -178,8 +180,6 @@ We have created a fuzzy model by using a plug-in "mine for fuzzy model" and we g
 - We discussed above that an event "send appeal to prefecture" cannot be the end stage, the end event should be payment or send for credit collection after. But in this model we found that there is a payment loop and a transition to an event "send for credit collection".
 
 ### Petri-net process model on filtered data
-
-
 
 
 
