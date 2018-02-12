@@ -180,11 +180,17 @@ We have created a fuzzy model by using a plug-in "mine for fuzzy model" and we g
 
 ### mine Petri net with inductive miner - Fig 9
 
-We created a "mine Petri net with inductive miner" visualization which produced a more detailed preliminary model.
-The figure is shown below. 
+We created a "mine Petri net with inductive miner" visualization which produced a more detailed preliminary model and has very good features. The figure is shown below. 
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_8.png)
 
+- We can see that there are a lot of black boxes in the figure and these black boxes are parallel to every event except create fine and add penalty.
+
+- The black boxes parallel to an event means that event can be skipped or bypassed. So, it means each and every event can be bypassed except two events i.e create fine and add penalty. 
+
+- This figure also shows that there is no connection between add penalty and payment and according to our analysis from the above visualizations that around 10% of the cases ended from add penalty to payment. 
+
+- We can also see that there is no loop around payment, it means that payment can only happen once per trace. 
 
 
 
