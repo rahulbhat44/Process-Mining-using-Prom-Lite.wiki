@@ -186,13 +186,13 @@ We created a "mine Petri net with inductive miner" visualization which produced 
 
 - We can also see that there is no loop around payment, it means that payment can only happen once per trace. 
 
-# Conformance Analysis - Fig 9
+### Conformance Analysis - Fig 9
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_9.png)
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_10.png)
 
-# Performance Analysis - Fig 10
+### Performance Analysis - Fig 10
 
 
 
