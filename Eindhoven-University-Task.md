@@ -194,5 +194,6 @@ We created a "mine Petri net with inductive miner" visualization which produced 
 
 ### Performance Analysis - Fig 10
 
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_11.png)
 
-
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_12.png)
