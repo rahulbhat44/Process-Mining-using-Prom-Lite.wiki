@@ -197,3 +197,12 @@ We created a "mine Petri net with inductive miner" visualization which produced 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_11.png)
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_12.png)
+
+
+
+
+
+around 25,000 model moves i.e missing execution of activities and 19,000 log moves ie activities not allowed by
+the model. 
+
+red means the no. of executions below the threshold of minimum instances that means no rules can discover these activities. 
