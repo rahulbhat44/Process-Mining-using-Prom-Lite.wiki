@@ -158,12 +158,6 @@ We can see that events are occurring in the same order we shown above (1 -> 2 ->
 
 - From this we can assume that this visualization doesn't show the whole dataset, it is possible that this visualization shows only the sample dataset. 
 
-###  Dotted chart represents trace processing in time: colour attribute - event name Fig 7
-
-- We can see in the above figure that the traces start with the event "create fine" shows in light green colour and after that, there is an event "payment" shown in yellow colour and then event "insert fine" shows in dark blue colour and so on. 
-
-- We can see from the figure that after 2012 the activities are happening but very less, so we can say that most of the cases got closed after 2012. 
-
 ### Fuzzy process model - Fig 8
 
 We have created a fuzzy model by using a plug-in "mine for fuzzy model" and we got the figure shown below. Let's see what this model is showing.
