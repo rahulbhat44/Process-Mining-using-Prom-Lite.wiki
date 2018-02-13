@@ -158,7 +158,7 @@ We can see that events are occurring in the same order we shown above (1 -> 2 ->
 
 - From this we can assume that this visualization doesn't show the whole dataset, it is possible that this visualization shows only the sample dataset. 
 
-### Fuzzy process model - Fig 8
+### Fuzzy process model - Fig 7
 
 We have created a fuzzy model by using a plug-in "mine for fuzzy model" and we got the figure shown below. Let's see what this model is showing.
 
@@ -172,7 +172,7 @@ We have created a fuzzy model by using a plug-in "mine for fuzzy model" and we g
 
 - We discussed above that an event "send appeal to prefecture" cannot be the end stage, the end event should be payment or send for credit collection. But in this model, we found that there is a payment loop and a transition to an event "send for credit collection".
 
-### mine Petri net with inductive miner - Fig 9
+### mine Petri net with inductive miner - Fig 8
 
 We created a "mine Petri net with inductive miner" visualization which produced a more detailed preliminary model and has very good features. The figure is shown below. 
 
@@ -186,8 +186,13 @@ We created a "mine Petri net with inductive miner" visualization which produced 
 
 - We can also see that there is no loop around payment, it means that payment can only happen once per trace. 
 
+# Conformance Analysis - Fig 9
 
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_9.png)
 
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_10.png)
+
+# Performance Analysis - Fig 10
 
 
 
