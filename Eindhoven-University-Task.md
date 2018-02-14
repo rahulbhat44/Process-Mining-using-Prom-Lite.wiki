@@ -80,7 +80,6 @@ The above visualization shows the first 9 traces and below we can see the descri
 
 - We can see that in the second last row i.e 8th row that the event ended with "send appeal to prefecture" and we know that this can not be the end event of a trace, there should be an event "payment" or "send to credit collection" so from this we can conclude that 2,497 cases are still pending. 
 
-
 ### Dotted Chart with Color Attribute: Index in Trace: Fig 4
 
 Next visualization is a dotted chart in which the X-axis is a timestamp and Y-axis is event name and the colour represents the index. Below you can see that visualization. 
@@ -162,7 +161,11 @@ We can see that events are occurring in the same order we shown above (1 -> 2 ->
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_14.png)
 
+- We know that when the cases are entered and are processed there would be line around the main diagonal and a diagonal line is clearly visible here, but there is much more.
 
+- The dark green vertical stripes are credit collection events, that are performed once each year.
+
+- We can see that there are many blue dots in the year 2012. These dots are "send appeal to prefecture". 
 
 
 ### Fuzzy process model - Fig 7
