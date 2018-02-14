@@ -158,6 +158,13 @@ We can see that events are occurring in the same order we shown above (1 -> 2 ->
 
 - From this we can assume that this visualization doesn't show the whole dataset, it is possible that this visualization shows only the sample dataset. 
 
+### Dotted chart: trace processing in time (colour represents event name)
+
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_14.png)
+
+
+
+
 ### Fuzzy process model - Fig 7
 
 We have created a fuzzy model by using a plug-in "mine for fuzzy model" and we got the figure shown below. Let's see what this model is showing.
@@ -223,4 +230,3 @@ Let's see the global statistics of our performance model.
 - We can see that the average waiting time is 17.52 months, but some cases take 111.03 months.
 
 - The waiting time is the time it takes the credit collecting agency to collect. Many fines could have been collected much earlier i.e 1.13 months.
-
