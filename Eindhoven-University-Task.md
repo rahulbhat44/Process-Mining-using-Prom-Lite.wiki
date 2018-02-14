@@ -214,6 +214,10 @@ We also produced a performance analysis of a Petri model by using a plug-in "rep
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_11.png)
 
+### Performance statistics for an event "send for credit collection" shown below.
+
+![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_12.png)
+
 Let's see the global statistics of our performance model.
 
 - We can see that the average case Throughput time is 11.39 months.
@@ -226,9 +230,7 @@ Let's see the global statistics of our performance model.
 
 - In the above figure, we can see that one activity and one node is coloured red, this means that there is a possible performance problem.
 
-### Performance statistics for an event "send for credit collection" shown below.
-
-![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_12.png)
+#
 
 - We can see that the average waiting time is 17.52 months, but some cases take 111.03 months.
 
