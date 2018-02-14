@@ -214,15 +214,13 @@ Let's see the global statistics of our performance model.
 
 - Forth we can see that out of 150370 cases 8179 cases are not perfectly fitting i.e 1.8% cases.
 
-- We analysed normal cases so there must be some cases that are still in progress or lost in the system are not used in this analysis. 
+- In the above figure, we can see that one activity and one node is coloured red, this means that there is a possible performance problem.
+
+### Performance statistics for an event "send for credit collection" shown below.
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_12.png)
 
+- We can see that the average waiting time is 17.52 months, but some cases take 111.03 months.
 
+- The waiting time is the time it takes the credit collecting agency to collect. Many fines could have been collected much earlier i.e 1.13 months.
 
-
-
-around 25,000 model moves i.e missing execution of activities and 19,000 log moves ie activities not allowed by
-the model. 
-
-red means the no. of executions below the threshold of minimum instances that means no rules can discover these activities. 
