@@ -230,7 +230,7 @@ Let's see the global statistics of our performance model.
 
 - In the above figure, we can see that one activity and one node is coloured red, this means that there is a possible performance problem.
 
-#
+# Element Statistics
 
 - We can see that the average waiting time is 17.52 months, but some cases take 111.03 months.
 
