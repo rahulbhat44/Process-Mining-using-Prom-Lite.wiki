@@ -188,13 +188,33 @@ We created a "mine Petri net with inductive miner" visualization which produced 
 
 ### Conformance Analysis - Fig 9
 
+We created a conformance analysis by using a plugin "replay a log on Petri-net for Conformance Analysis" which helps us to check how well our Petri-net can reproduce the traces in the input event-log. 
+
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_9.png)
+
+Above figure, we can see our conformance analysis which shows the global statistics for the match.
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_10.png)
 
+The traces in the event-log and the Petri-net match very well, the agreement is about 99.1%.
+
 ### Performance Analysis - Fig 10
 
+We also produced a performance analysis of a Petri model by using a plug-in "replay a log on a Petri-net for performance/conformance analysis" shown below.
+
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_11.png)
+
+Let's see the global statistics of our performance model.
+
+- We can see that the average case Throughput time is 11.39 months.
+
+- We can also see that the minimum time is 0 months, from this we can conclude that some cases probably dismissed in the early stage i.e at first step.
+
+- Third, we see that some cases take 145.73 months. 
+
+- Forth we can see that out of 150370 cases 8179 cases are not perfectly fitting i.e 1.8% cases.
+
+- We analysed normal cases so there must be some cases that are still in progress or lost in the system are not used in this analysis. 
 
 ![alt text](https://github.com/rahulbhat44/Process-Mining-using-Prom-Lite/blob/master/Images/Fig_12.png)
 
